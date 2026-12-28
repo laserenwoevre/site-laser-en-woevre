@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
-  <title id="title">Illustration de gravure UV sur cristal</title><desc id="desc">Un cristal transparent gravé d'un motif fin, posé sur un fond bleu nuit.</desc>
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102d49"/><stop offset="1" stop-color="#07131f"/></linearGradient><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#d8f6ff" stop-opacity=".86"/><stop offset=".45" stop-color="#6ad3ed" stop-opacity=".22"/><stop offset="1" stop-color="#dfffff" stop-opacity=".72"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="17"/></filter></defs>
-  <rect width="900" height="600" fill="url(#bg)"/><ellipse cx="450" cy="492" rx="210" ry="34" fill="#53bbec" opacity=".17" filter="url(#glow)"/>
-  <path d="M450 82 625 210 574 470 450 520 326 470 275 210Z" fill="url(#glass)" stroke="#bff3ff" stroke-opacity=".82" stroke-width="4"/><path d="m450 82 3 438m-178-310 178 31 172-31M326 470l127-129 121 129M275 210l178 131 172-131" fill="none" stroke="#d7fbff" stroke-opacity=".56" stroke-width="3"/>
-  <circle cx="453" cy="327" r="68" fill="none" stroke="#f1ffff" stroke-width="4"/><path d="M416 346c17-41 56-46 77-3m-63-42 2-17m41 20 9-14m-25 80-1 26" fill="none" stroke="#f1ffff" stroke-width="4" stroke-linecap="round"/><circle cx="454" cy="327" r="5" fill="#e2ffff"/>
-  <text x="450" y="565" text-anchor="middle" fill="#d5eaff" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">GRAVURE UV · ILLUSTRATION</text>
-</svg>

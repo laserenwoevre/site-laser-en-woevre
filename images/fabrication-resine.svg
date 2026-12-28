@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
-  <title id="title">Illustration de figurine imprimée en résine</title><desc id="desc">Une figurine détaillée et un petit modèle sur un socle, sur fond sombre.</desc>
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#24334d"/><stop offset="1" stop-color="#101826"/></linearGradient><linearGradient id="resin" x2="1" y2="0"><stop stop-color="#71b8ed"/><stop offset=".48" stop-color="#e4f0ff"/><stop offset="1" stop-color="#6689bd"/></linearGradient></defs>
-  <rect width="900" height="600" fill="url(#bg)"/><ellipse cx="445" cy="515" rx="245" ry="32" fill="#6ea7e2" opacity=".14"/>
-  <path d="M290 470c12-46 47-79 93-97l35-17v-39c-23-18-36-44-36-75v-41c0-57 37-99 88-99s88 42 88 99v41c0 31-13 57-36 75v39l35 17c46 18 81 51 93 97l18 37H272Z" fill="url(#resin)" stroke="#d8eaff" stroke-width="4"/>
-  <path d="M380 262c18-9 37-11 55-2m58 0c18-9 37-7 55 2M416 301c26 17 51 17 77 0m-53-74h1m47 0h1" fill="none" stroke="#27354d" stroke-width="8" stroke-linecap="round"/><path d="M329 432c54 34 177 40 242 0M357 450l-11 58m194-58 11 58" fill="none" stroke="#b4d7f0" stroke-width="6" opacity=".8"/>
-  <path d="M280 508h330l-22 40H302Z" fill="#5682b5" stroke="#bfd9f3" stroke-width="3"/>
-  <text x="445" y="582" text-anchor="middle" fill="#d5eaff" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">IMPRESSION RÉSINE · ILLUSTRATION</text>
-</svg>
